@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusShift</string>
+    <string name="launcher_name">FocusShift 홈</string>
+    <string name="listener_name">FocusShift 알림 제어</string>
+</resources>
